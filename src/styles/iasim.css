@@ -50,6 +50,19 @@ picture {
   display: block;
 }
 
+figure {
+    text-align:center;
+    margin: 1.5em 0;
+}
+
+
+
+figcaption {
+    text-size: 0.6em;
+    color: #808080;
+}
+
+
 input, button,
 textarea, select {
   font-family: inherit;
